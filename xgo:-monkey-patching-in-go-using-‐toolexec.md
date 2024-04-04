@@ -1,3 +1,8 @@
++++
+title = 'xgo: monkey patching in go using ‐toolexec'
+date = 2024-04-04T15:32:15+08:00
++++
+
 # Overview
 In this blog, I will break down the implementation details in xgo.
 
@@ -31,7 +36,7 @@ The difference can be visualized by a diagram:
 ![image](https://github.com/xhd2015/xgo/assets/14964938/5e020865-fd1d-49d3-be72-7ee2233a3c5f)
 
 As shown in the diagram, once the function is called, it's control flow is first transferred to `Trap`, then a list of interceptors will 
- examine if current call should be mocked, modified, recorded or stopped according to on their purpose.
+ examine if current call should be mocked, modified, recorded or stopped according to their purpose.
 
 The idea is simple, but arises a few questions:
 - how can the go compiler see the instrumented code?
@@ -42,7 +47,7 @@ These two questions reflect xgo's two basic parts: instrumenting the compiler an
 Let's take a look at the first one.
 
 # How can the go compiler see the instrumented code?
-To let go compiler see the code that different from it's original source, something in the middle must happen.
+To let go compiler see the code that's different from it's original source, something in the middle must happen.
 
 Luckily, the `go build` has a flag called `-toolexec`:
 ```sh
@@ -58,7 +63,7 @@ $ go help build
 ```
 If you google `go toolexec`, they even have an example: https://go.dev/src/cmd/go/testdata/script/toolexec.txt.
 
-In short, the `-toolexec` flag lets the user watch each `compile` and `link` command invoked by go, and perform some kind of instrumentation if needed, illustrated as below:
+In short, the `-toolexec` flag lets the user intercept each `compile` and `link` command invoked by go, and perform some kind of instrumentation if needed, illustrated as below:
 
 ![image](https://github.com/xhd2015/xgo/assets/14964938/d92c9e51-8024-4380-8d41-9b6c23dada56)
 
@@ -73,7 +78,7 @@ Now, the compiler has added the trap call for us, how do we know what kind of ch
 
 We cannot make every package depends on `xgo` because they probably do not need it. 
 
-Well, here the `runtime` is also instrumented to forward the call to `xgo`. Because in go, every package implicitly depends on the `runtime` package. The control flow illustrated as below:
+Well, here the `runtime` is also instrumented to forward the call to `xgo`. Because in go, every package implicitly depends on the `runtime` package. The control flow is illustrated as below:
 
 ![image](https://github.com/xhd2015/xgo/assets/14964938/81486c52-69bb-4468-b894-27634f9981bc)
 
@@ -114,4 +119,4 @@ Pros:
 Cons:
 - The user need to install xgo to enable trapping
 
-Thanks for your reading, the core implementation of the xgo is all above. How do you think of it? Leave a comment and let us discuss!
+Thanks for your reading, the core implementation of the xgo is all above. How do you think of it? Leave a comment [here](https://github.com/xhd2015/xgo/issues/7) and let us discuss!
