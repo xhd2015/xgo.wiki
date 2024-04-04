@@ -1,8 +1,3 @@
-+++
-title = 'xgo: monkey patching in go using ‐toolexec'
-date = 2024-04-04T15:32:15+08:00
-+++
-
 # Overview
 In this blog, I will break down the implementation details in xgo.
 
