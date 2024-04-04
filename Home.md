@@ -1,1 +1,4 @@
 Welcome to the xgo wiki!
+
+
+https://github.com/xhd2015/xgo/wiki/xgo:-monkey-patching-in-go-using-%E2%80%90toolexec
