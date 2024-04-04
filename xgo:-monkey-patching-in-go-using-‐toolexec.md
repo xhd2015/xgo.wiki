@@ -1,3 +1,5 @@
+> Original Blog: https://blog.xhd2015.xyz/posts/xgo-monkey-patching-in-go-using-toolexec/
+
 # Overview
 In this blog, I will break down the implementation details in xgo.
 
