@@ -77,9 +77,9 @@ Well, here the `runtime` is also instrumented to forward the call to `xgo`. Beca
 
 ![image](https://github.com/xhd2015/xgo/assets/14964938/81486c52-69bb-4468-b894-27634f9981bc)
 
-It's actual dependency injection. This way, no code must explicitly depends on xgo.
+It's actual dependency injection. This way, no code must explicitly depend on xgo.
 
-The above code can found at [runtime/trap_runtime/xgo_trap.go](https://github.com/xhd2015/xgo/blob/master/runtime/trap_runtime/xgo_trap.go#:~:text=__xgo_trap) and [runtime/trap/trap.go](https://github.com/xhd2015/xgo/blob/master/runtime/trap/trap.go#:~:text=func%20trapImpl)
+The above code can be found at [runtime/trap_runtime/xgo_trap.go](https://github.com/xhd2015/xgo/blob/master/runtime/trap_runtime/xgo_trap.go#:~:text=__xgo_trap) and [runtime/trap/trap.go](https://github.com/xhd2015/xgo/blob/master/runtime/trap/trap.go#:~:text=func%20trapImpl)
 
 To make the trap extensible, xgo has abstracted a concept called interceptor. It has the following signature:
 ```go
@@ -105,7 +105,7 @@ When you run `xgo test ./`, it does the following things:
  7. once all compilation finished, go invoke link to generate the executable, and you get a instrumented binary!
 
 # Pros and Cons
-As a result, xgo has gained both advantages and disadvantages from the above mechanism.
+As a result, xgo has gained both prons and cons from the above mechanism.
 Pros:
 - Concurrent safety: it does not replace function which requires modifying global address, thus each goroutine can setup its own interceptor and remove them individually,
 - Compatibility: it rewrite source code instead of architectural instruction, so it is OS and arch agnostic,
