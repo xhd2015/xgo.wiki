@@ -81,7 +81,7 @@ Well, here the `runtime` is also instrumented to forward the call to `xgo`. Beca
 
 It's actual dependency injection. This way, no code must explicitly depend on xgo.
 
-The above code can be found at [runtime/trap_runtime/xgo_trap.go](https://github.com/xhd2015/xgo/blob/master/runtime/trap_runtime/xgo_trap.go#:~:text=__xgo_trap) and [runtime/trap/trap.go](https://github.com/xhd2015/xgo/blob/master/runtime/trap/trap.go#:~:text=func%20trapImpl)
+The above code can be found at [patch/trap_runtime/xgo_trap.go](https://github.com/xhd2015/xgo/blob/master/patch/trap_runtime/xgo_trap.go#:~:text=__xgo_trap) and [runtime/trap/trap.go](https://github.com/xhd2015/xgo/blob/master/runtime/trap/trap.go#:~:text=func%20trapImpl)
 
 To make the trap extensible, xgo has abstracted a concept called interceptor. It has the following signature:
 ```go
