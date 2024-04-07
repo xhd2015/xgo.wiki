@@ -76,4 +76,7 @@ helper:
 ```
 
 # Implicit Type Conversions
-Two kinds: assignment and binary operation
+Three kinds: 
+1. assignment
+2. binary operation
+3. switch case comparision
