@@ -16,7 +16,12 @@ However it seems debug unit test faster is not a claim.
 # Overview
 Xgo has a set of tools to help go developer write unit tests faster and easier.
 
-This blog introduces the trace utility.
+These tools include:
+- Trace
+- Mock
+- Trap
+
+This blog introduces the Trace utility.
 
 # The problem
 When starting with a new strange project, or debugging a rather complex logic path of code, we cannot quickly get a picture of what whole program will do. 
@@ -29,7 +34,7 @@ Fortunately, there is a better way -- the xgo trace.
 
 To demonstrate how trace helps us understand code quickly, I'll start with a random project that I saw in a post asked by a reddit user the other day(https://www.reddit.com/r/golang/s/RpEtEApIUj).
 
-# Clone the repo and run its test
+# Clone the repo and run some tests
 The project I choose is: https://github.com/pocketbase/pocketbase.
 
 First, clone it
