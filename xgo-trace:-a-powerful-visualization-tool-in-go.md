@@ -29,7 +29,7 @@ To demonstrate how trace helps us understand code quickly, I'll start with a ran
 # Clone the repo and run some tests
 The project chosen is [pocketbase](https://github.com/pocketbase/pocketbase).
 
-To get started, let's:
+To get started, let's follow these steps:
 
 1. Clone it
 ```sh
