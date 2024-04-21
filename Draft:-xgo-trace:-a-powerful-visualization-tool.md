@@ -25,6 +25,15 @@ These tools include:
 
 This blog introduces the Trace tool.
 
+
+
+![image](https://github.com/xhd2015/xgo/assets/14964938/b2d520d0-3ff4-47e5-b886-396d034f0b47)
+![image](https://github.com/xhd2015/xgo/assets/14964938/5a997b7b-102a-4983-85ea-22c4a91b2d7c)
+
+![image](https://github.com/xhd2015/xgo/assets/14964938/81a8d053-c5c4-494c-85c9-6839999aab2a)
+
+
+
 # About the Trace
 
 The trace in xgo can be used visualize execution of go program. 
