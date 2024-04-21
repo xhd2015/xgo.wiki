@@ -200,5 +200,5 @@ But the benefit is not only understanding new things quickly. It could also elim
 
 Using devle to debug the program is sometimes tedious if the code contains many level of indirections. But xgo reveals all compile-time indirections to their implementations, which means you can get a real footprint of your program, and possibly finding the bottleneck of your program by looking at the cost of each step.
 
-That's all, thanks for reading! You can leave a comment at [https://github.com/xhd2015/xgo](https://github.com/xhd2015/xgo). And if you find this project useful, please leave a star to make it to be seen by more people!
+That's all, thanks for reading! You can leave a comment at [https://github.com/xhd2015/xgo](https://github.com/xhd2015/xgo) if you'd like to discuss. And if you find this project useful, please leave a star so more people can see it!
 
