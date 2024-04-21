@@ -14,7 +14,7 @@ In case you don't know, the xgo project is at [https://github.com/xhd2015/xgo](h
 
 The trace in xgo can be used to visualize execution of a go program. 
 
-In some cases, this can replace a debugger, reducing the effort to find a bug.
+In some cases, this can replace the debugger, reducing the effort to find a bug.
 
 # The problem
 
