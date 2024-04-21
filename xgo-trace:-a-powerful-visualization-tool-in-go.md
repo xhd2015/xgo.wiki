@@ -27,7 +27,7 @@ Fortunately, this will never be the case in xgo, which brings a trace utility to
 To demonstrate how trace helps us understand code quickly, I'll start with a random project asked by a reddit user the other day, which can be found at https://www.reddit.com/r/golang/s/RpEtEApIUj.
 
 # Clone the repo and run some tests
-The project chosen is called [pocketbase](https://github.com/pocketbase/pocketbase).
+The project chosen is [pocketbase](https://github.com/pocketbase/pocketbase).
 
 To get started, let's:
 
