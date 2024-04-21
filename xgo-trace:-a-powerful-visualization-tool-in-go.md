@@ -155,6 +155,7 @@ func RequireAdminAuth() echo.MiddlewareFunc {
 That is so obvious, the line `admin, _ := c.Get(ContextAdminKey).(*models.Admin)` just returned nil, so the error pops up.
 
 So there must be somewhere a `*models.Admin` is injected to the context, and by looking at the stack trace, we find this func:
+
 ![image](https://github.com/xhd2015/xgo/assets/14964938/81a8d053-c5c4-494c-85c9-6839999aab2a)
 
 Let's look into its code by clicking the VSCode icon, which leads us to [apis/middlewares.go#L219](https://github.com/pocketbase/pocketbase/blob/4cfabc61e682549a82f073b7be1d57959673e0da/apis/middlewares.go#L219):
